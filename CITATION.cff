@@ -9,7 +9,7 @@ abstract: >-
   every encrypted object decrypts to its original SHA-256.
 authors:
   - name: "TicketWave HQ Ltd"
-    website: "https://ticketwavehq.com"
+    website: "https://dacros.com/about"
 version: "1.0.0"
 date-released: "2026-11-10"
 license: MIT

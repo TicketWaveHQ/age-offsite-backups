@@ -423,4 +423,4 @@ macOS ([workflow](.github/workflows/ci.yml)).
 - Released under the [MIT License](LICENSE). If you cite it, see
   [CITATION.cff](CITATION.cff).
 
-Maintained by [TicketWave HQ](https://ticketwavehq.com), a UK company (Companies House 17143167).
+Maintained by [TicketWave HQ](https://dacros.com/about), a UK company (Companies House 17143167).
