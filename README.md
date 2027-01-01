@@ -1,5 +1,8 @@
 # age-offsite-backups
 
+[![CI](https://github.com/TicketWaveHQ/age-offsite-backups/actions/workflows/ci.yml/badge.svg)](https://github.com/TicketWaveHQ/age-offsite-backups/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-blue.svg)](LICENSE)
+
 Encrypt backup files with [age](https://age-encryption.org) on the machine
 that makes them, upload them to S3-compatible object storage, and prove on a
 separate machine that every one of them still decrypts to the original bytes.
@@ -423,4 +426,4 @@ macOS ([workflow](.github/workflows/ci.yml)).
 - Released under the [MIT License](LICENSE). If you cite it, see
   [CITATION.cff](CITATION.cff).
 
-Maintained by [TicketWave HQ](https://dacros.com/about), a UK company (Companies House 17143167).
+Made and maintained by [Jordan Gilbert](https://ticketwavehq.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) at [TicketWave HQ](https://ticketwavehq.com/about), a UK company (Companies House 17143167).
